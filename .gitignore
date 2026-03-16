@@ -1,0 +1,52 @@
+# PHP
+*.log
+*.cache
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.sql.bak
+*.db.bak
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Composer
+vendor/
+composer.lock
+
+# Node.js (if any)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# XAMPP specific
+/xampp/
+/apache/
+/mysql/data/
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/
+tmp/
